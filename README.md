@@ -1,50 +1,44 @@
-# Welcome to your Expo app 👋
+# TynpuAllocations - Gestión de Asignaciones
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Proyecto de aplicación móvil para la gestión de consultores y su asignación a proyectos.
 
-## Get started
+## 🚀 Funcionalidades actuales
 
-1. Install dependencies
+- **Inicio de Sesión**: Acceso al panel principal.
+- **Visualización**: Listado de proyectos y consultores activos.
+- **Gestión (CRUD)**:
+    - Crear, editar y eliminar consultores.
+    - Crear, editar y eliminar proyectos.
+- **Asignaciones**: Formulario para asignar un consultor a un proyecto con horario de inicio y fin.
+- **Filtros y Paginación**: Carga progresiva de datos y actualización por arrastre (pull-to-refresh).
+- **Detalles**: Ver información extendida de cada recurso.
 
+## 🛠️ Tecnologías
+
+- **Expo** & **React Native**.
+- **Zustand**: Para el manejo del estado global.
+- **NativeWind**: Para los estilos.
+- **React Hook Form**: Para la validación de formularios.
+
+## ⚙️ Configuración
+
+1. Clonar e instalar:
    ```bash
+   git clone https://github.com/jeanPierreR99/tynpu-app.git
+   cd tynpu-app
    npm install
    ```
-
-2. Start the app
-
+2. Configurar la URL de la API en `store/useAppStore.ts`:
+   ```typescript
+   const API_BASE_URL = 'http://tu-ip-local:3000/api';
+   ```
+3. Ejecutar:
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## 📂 Directorios
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- `app/`: Pantallas y rutas.
+- `components/`: Componentes de UI y formularios.
+- `store/`: Estado de la app y llamadas al servidor.
